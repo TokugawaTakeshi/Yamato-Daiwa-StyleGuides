@@ -1,6 +1,6 @@
 {
   "name": "@yamato-daiwa/style_guides",
-  "version": "0.16.0",
+  "version": "0.16.1",
   "description": "Strict guidelines for ESLint and Pug.",
   "engines": {
     "node": ">=22.0.0"
@@ -51,8 +51,9 @@
   "files": [
     "Overridings",
     "Rules",
+    "Utils",
     "ECMAScript.js",
-    "ESLintUtils",
+    "ESLintUtils.js",
     "Markup.js"
   ],
   "scripts": {
