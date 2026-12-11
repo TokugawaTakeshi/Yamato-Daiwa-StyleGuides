@@ -7,8 +7,10 @@ module.exports = function setNodeJS_Scope(globs) {
 
     files: globs,
 
-    globals: {
-      ...globals.browser
+    languageOptions: {
+      globals: {
+        ...globals.browser
+      }
     }
 
   };

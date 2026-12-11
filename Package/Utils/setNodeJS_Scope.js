@@ -9,11 +9,14 @@ module.exports = function setNodeJS_Scope(globs) {
 
     files: globs,
 
-    globals: {
-      ...globals.node,
-      BufferEncoding: "readonly",
-      NodeJS: "readonly"
+    languageOptions: {
+      globals: {
+        ...globals.node,
+        BufferEncoding: "readonly",
+        NodeJS: "readonly"
+      }
     },
+
 
     plugins: {
       n: nodePlugin

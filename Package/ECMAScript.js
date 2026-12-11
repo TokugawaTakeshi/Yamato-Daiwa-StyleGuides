@@ -44,6 +44,7 @@ module.exports = [
   },
 
   {
+
     files: [
       "eslint.config.js",
       "eslint.config.mjs",
@@ -52,7 +53,11 @@ module.exports = [
       "eslint.config.mts",
       "eslint.config.cts",
     ],
-    globals: { ...globals.node }
+
+    languageOptions: {
+      globals: { ...globals.node }
+    }
+
   },
 
   {
