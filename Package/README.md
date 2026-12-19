@@ -22,14 +22,14 @@ npm i @yamato-daiwa/style_guides -D -E
 ### Requirements
 
 **Yamato Daiwa Style Guides** takes care about plugins compatibility and keeping them up-date as possible.
-To provide the installation of required dependenceis, they has been marked as [peerDependencies](https://docs.npmjs.com/cli/v12/configuring-npm/package-json#peerdependencies).
+To provide the installation of required dependencies, they has been marked as [peerDependencies](https://docs.npmjs.com/cli/v12/configuring-npm/package-json#peerdependencies).
 Modern versions of **npm** automatically installing **peerDependencies**, so the only thing you have to care is 
   the compatibility of the following peer dependencies with already installed packages.
 
 + **@eslint-community/eslint-plugin-eslint-comments**: **~4.8.0** (any path version of **4.8**)
-+ **@stylistic/eslint-plugin**: **~6.1.0** (any path version of **6.1**)
-+ **@typescript-eslint/eslint-plugin**: **~8.75.0** (any path version of **8.75**)
-+ **@typescript-eslint/parser**: **~8.75.0** (any path version of **8.75**)
++ **@stylistic/eslint-plugin**: **~5.10.0** (any path version of **5.10**)
++ **@typescript-eslint/eslint-plugin**: **~8.76.0** (any path version of **8.75**)
++ **@typescript-eslint/parser**: **~8.76.0** (any path version of **8.75**)
 + **eslint**: **~9.39.0** (any path version of **9.39**)
 + **eslint-plugin-import**: **~2.32.0** (any path version of **2.32**)
 + **eslint-plugin-n**: **~18.6.0** (any path version of **18.5**)
@@ -50,7 +50,7 @@ Unfortunately, the following dependencies is not supporting the ESLint v10 yet:
 | eslint-plugin-import | https://github.com/import-js/eslint-plugin-import/issues/3278 |
 
 We'll provide the ESLint 10 support once the following dependencies will do.
-The dropping of these dependencies is also being considered because they are seems to be abandoned.
+Also, the migrating to **@eslint-react/eslint-plugin** and **eslint-plugin-import-x** is being considered.
 
 
 ### Usage

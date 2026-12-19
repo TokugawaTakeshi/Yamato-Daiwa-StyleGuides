@@ -171,6 +171,9 @@ module.exports = {
   "@stylistic/one-var-declaration-per-line": [ "error", "initializations" ],
   "prefer-object-spread": "error",
   "prefer-regex-literals": [ "error", { disallowRedundantWrapping: true } ],
+  "@stylistic/array-bracket-newline": [ "warn", "consistent" ],
+  "@stylistic/array-bracket-spacing": [ "warn", "always" ],
+  "@stylistic/array-element-newline": [ "warn", "consistent" ],
   "@stylistic/arrow-parens": [ "warn", "always" ],
   "@stylistic/arrow-spacing": [ "warn", { before: true, after: true } ],
   "@stylistic/block-spacing": [ "warn", "always" ],
@@ -179,7 +182,9 @@ module.exports = {
   "@stylistic/comma-style": [ "error", "last" ],
   "@stylistic/computed-property-spacing": [ "warn", "never" ],
   "@stylistic/dot-location": [ "warn", "object" ],
+  "@stylistic/function-call-argument-newline": [ "warn", "consistent" ],
   "@stylistic/function-call-spacing": "warn",
+  "@stylistic/function-paren-newline": [ "warn", "consistent" ],
   "@stylistic/generator-star-spacing": [ "warn", { before: true, after: false } ],
   "@stylistic/jsx-quotes": [ "error", "prefer-double" ],
   "@stylistic/key-spacing": [
@@ -195,14 +200,6 @@ module.exports = {
     {
       before: true,
       after: true
-    }
-  ],
-  "@stylistic/list-style": [
-    "warn",
-    {
-      singleLine: { spacing: "always" },
-      multiLine: { minItems: 2 },
-      empty: "never"
     }
   ],
   "logical-assignment-operators": [ "warn", "never" ],
