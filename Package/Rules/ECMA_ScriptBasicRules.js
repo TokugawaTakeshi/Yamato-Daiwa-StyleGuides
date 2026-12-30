@@ -202,7 +202,6 @@ module.exports = {
       after: true
     }
   ],
-
   "logical-assignment-operators": [ "warn", "never" ],
   "@stylistic/max-statements-per-line": [ "warn", { max: 2 } ],
   "@stylistic/member-delimiter-style": [
@@ -377,7 +376,6 @@ module.exports = {
     }
   ],
   "@stylistic/object-curly-newline": [ "warn", { consistent: true } ],
-
 
   /* ━━━ Preventing of Deprecated or not Recommended Functionality ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
   eqeqeq: [ "error", "always" ],
