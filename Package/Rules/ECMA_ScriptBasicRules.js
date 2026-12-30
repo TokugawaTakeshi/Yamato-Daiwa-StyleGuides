@@ -240,6 +240,8 @@ module.exports = {
   */
   /* "@stylistic/no-whitespace-before-property": "warn"  */
 
+  "@stylistic/object-curly-spacing": [ "warn", "always" ],
+  "@stylistic/object-property-newline": [ "warn", { allowAllPropertiesOnSameLine: true } ],
   "@stylistic/operator-linebreak": [ "warn", "after" ],
   "@stylistic/quote-props": [ "warn", "as-needed" ],
   "@stylistic/quotes": [ "error", "double", { avoidEscape: true } ],
@@ -373,7 +375,7 @@ module.exports = {
       maxEOF: 1
     }
   ],
-
+  "@stylistic/object-curly-newline": [ "warn", { consistent: true } ],
 
   /* ━━━ Preventing of Deprecated or not Recommended Functionality ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
   eqeqeq: [ "error", "always" ],
